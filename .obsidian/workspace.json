@@ -1,0 +1,202 @@
+{
+  "main": {
+    "id": "7553ad53b1c12fdf",
+    "type": "split",
+    "children": [
+      {
+        "id": "889f429918ebc38d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c4e81c60e16472fd",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b0f07bccfdfbe45f",
+    "type": "split",
+    "children": [
+      {
+        "id": "391af31d6f95266b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "50ea3fca8d017a6d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "4124382ddc4a0358",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "cba7d807ce1d1327",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ada8adac81798024",
+    "type": "split",
+    "children": [
+      {
+        "id": "0babcdca5684a5cf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6bbb7097929572ff",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "b3ac28e463d402da",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "cf5f9f85a37c2973",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "fdd2f8a7d6193018",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "8d4626b76ef37f9a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "c4e81c60e16472fd",
+  "lastOpenFiles": [
+    "TDP-2026-LinuxCourse/Exersise/Lab2/putty-64bit-0.85-installer.msi",
+    "TDP-2026-LinuxCourse/Exersise/Lab2/Lab-2_EC2_Cheat_Sheet.md",
+    "TDP-2026-LinuxCourse/Exersise/Lab-2_Creating_an_Amazon_EC2_Instance.md",
+    "TDP-2026-LinuxCourse/Exersise/Lab2/Lab-2_Creating_an_Amazon_EC2_Instance.md",
+    "TDP-2026-LinuxCourse/Exersise/Lab2",
+    "TDP-2026-LinuxCourse/Exersise/Lab-2_EC2_Cheat_Sheet.md",
+    "TDP-2026-LinuxCourse/Exersise/Lab-2_EC2_Cheat_Sheet.md.tmp.20124.0ababb20e0fd",
+    "Pasted image 20261128115024.png",
+    "TDP-2026-LinuxCourse/Exersise/Junk-KeyMat/Unconfirmed 577099.crdownload",
+    "TDP-2026-LinuxCourse/Exersise/putty-64bit-0.85-installer.msi",
+    "TDP-2026-LinuxCourse/Exersise/Unconfirmed 761496.crdownload",
+    "TDP-2026-LinuxCourse/Exersise/Junk-KeyMat/From_Putty.ppk",
+    "TDP-2026-LinuxCourse/Exersise/Junk-KeyMat/puttygen.exe",
+    "TDP-2026-LinuxCourse/Exersise/Junk-KeyMat/Unconfirmed 374910.crdownload",
+    "TDP-2026-LinuxCourse/Exersise/Lab-2_Creating_an_Amazon_EC2_Instance.md.tmp.20124.38c68056141a"
+  ]
+}
