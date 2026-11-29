@@ -16,11 +16,11 @@
 - They're plain text files held in **RAM, not on disk** → lost at shutdown, rebuilt on next boot.
 - Three pseudo filesystems to know:
 
-| Dir | What it is | Notes |
-|---|---|---|
-| `/proc` | "process" – part of the **sysctl** system | Older design. CPU, memory, modules, devices |
-| `/sys` | **sysfs** (fs = filesystem) | Newer, better structured – lots of files are **symlinks** to the devices |
-| `/dev` | Device files, created at boot | One file per hardware device – used for mounting/controlling devices |
+| Dir     | What it is                                | Notes                                                                    |
+| ------- | ----------------------------------------- | ------------------------------------------------------------------------ |
+| `/proc` | "process" – part of the **sysctl** system | Older design. CPU, memory, modules, devices                              |
+| `/sys`  | **sysfs** (fs = filesystem)               | Newer, better structured – lots of files are **symlinks** to the devices |
+| `/dev`  | Device files, created at boot             | One file per hardware device – used for mounting/controlling devices     |
 
 - Most useful part of `/sys` is **`/sys/class`** – devices grouped by **type (class)**.
 
